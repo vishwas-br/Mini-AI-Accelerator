@@ -17,7 +17,7 @@ module ai_acc(clk, rst, start, done, result, x1, x2, x3, x4, w1, w2, w3, w4);
   reg [15:0] p1, p2, p3, p4;
   reg [16:0] s1, s2;
   
-  always @(posedge clk) 
+  always @ (posedge clk) 
   begin
     if (rst)
       begin
